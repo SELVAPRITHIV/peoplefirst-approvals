@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.git/
+.gitignore
+token-key.json
+local-secrets/
+.env
+*.log
